@@ -1,0 +1,8 @@
+.card{
+    border: 2px solid red;
+    border-radius: 20px;
+    padding: 20px;
+}
+.card img{
+    width: 300px;
+}
